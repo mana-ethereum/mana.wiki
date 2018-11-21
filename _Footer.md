@@ -1,0 +1,1 @@
+Visit our [Gitter channel](https://gitter.im/mana-ethereum/mana) for project discussion and assistance.
