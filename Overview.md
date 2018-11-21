@@ -2,7 +2,7 @@
 
 Mana-Ethereum is an open-source Ethereum client written in Elixir, a fault-tolerant language that runs on the Erlang Virtual Machine. Our client is permissively licensed under either Apache 2.0 or MIT.
 
-For more information, please see the [FAQs](FAQ.md)
+For more information on the project, please see the [FAQs](FAQ.md)
 
 ## In Development
 
